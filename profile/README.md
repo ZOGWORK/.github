@@ -1,22 +1,32 @@
 # ZOGWORK
 
-FTC robotics software — scouting, predictions, team management, and robot code.
-Named after Zog, the golden retriever.
+We build software for robotics teams, CAD designers, and people who want to know when their 3D print goes sideways.
 
-## The Control family
+## Main projects
 
-| Project | What it is |
-|---|---|
-| Control Scout | Free FTC scouting + match predictions for every team. Publishes its prediction accuracy openly. |
-| Control Point | Team management for robotics teams, with built-in AI. |
-| Control Kit | Onshape assembly BOM and purchasing tool for FTC teams. |
-| Control Vision | Local-first FTC match video analyzer — track robots, count cycles, clip highlights, score matches from video. |
+### [ControlScout](https://controlscout.org)
 
-## Robot code
+Scout FIRST Tech Challenge (FTC) teams for free, see match predictions, and check how often those predictions were right.
 
-- [BioHORS](https://github.com/ZOGWORK/BioHORS) — FTC BIOBUZZ 2026-27 robot code: teleop + auto for team 33950, First Street Kids Robotics.
+### [ControlPoint](https://tryctrlpoint.org)
 
-## Other tools
+Assign tasks, schedule meetings, and track attendance and spending across a robotics season. [View source](https://github.com/ZOGWORK/control-point)
 
-- [Wyze Print Monitor](https://github.com/ZOGWORK/wyze-print-monitor) — watch and control a Wyze Cam on your 3D printer, with local AI print-failure detection.
-- [CleanYourTV-WebOS](https://github.com/ZOGWORK/cleanyourtv-WebOS) — a clean home screen for rooted LG webOS TVs.
+### [ControlVision](https://github.com/ZOGWORK/control-vision)
+
+Review FTC match video on your own computer. Track robots, count scoring cycles, and clip highlights for your next team meeting.
+
+### [ControlKit](https://github.com/ZOGWORK/control-kit)
+
+Turn an Onshape assembly into a bill of materials, then export it to Excel to plan your parts order.
+
+## More from ZOGWORK
+
+- **[Ghost Draft](https://github.com/ZOGWORK/ghost-draft)** lets an AI agent build parts in Onshape and check each step against the feature tree.
+- **[Wyze Print Monitor](https://github.com/ZOGWORK/wyze-print-monitor)** brings a Wyze Cam feed into eufyMake Studio and can pause a failing print automatically.
+- **[Flamefall Analytics](https://github.com/ZOGWORK/flamefall-analytics)** lets you explore what experiments in microgravity tell us about fire safety in spacecraft.
+- **[BioHORS](https://github.com/ZOGWORK/BioHORS)** runs the autonomous and driver-controlled periods for FTC Team 33950, First Street Kids Robotics, in the 2026–27 BIOBUZZ season.
+
+---
+
+<sub>Named after Zog, the golden retriever.</sub>
